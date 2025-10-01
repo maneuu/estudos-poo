@@ -46,5 +46,12 @@ public class Retangulo {
 	public double calcularDiagonal() {
 		return Math.sqrt(Math.pow(largura, 2) + Math.pow(comprimento, 2));
 	}
+	
+	public boolean maior (Retangulo outro) {
+		return this.calcularArea() > outro.calcularArea();
+	}
+	public boolean dimensoesIguais(Retangulo outro) {
+		return (this.comprimento == outro.comprimento && this.largura == outro.largura);
+	}
 
 }
